@@ -1,8 +1,9 @@
 ## 关于我
 - 个人博客：https://lijinhongpassion.github.io
 - QQ：1755497577（备注:github）
+- email：1755497577@qq.com
 - github：https://github.com/LiJinHongPassion
-
+![](./wechat.png)
 
 ---
 ## demo目录
@@ -62,6 +63,7 @@
 [spring-boot-demo-task](https://github.com/LiJinHongPassion/springboot/tree/master/spring-boot-demo-task)：利用spring的@Scheduled注解实现定时任务
 
 sql：数据库文件
+
 ---
 
 ## 导入方式
